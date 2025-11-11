@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>EasyRetry</id>
+    <version>2.0.1</version>
+    <title>Easily retry your asynchronous operation</title>
+    <authors>EasyRetry</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseUrl>https://github.com/alicommit-malp/Easy-Retry/blob/master/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/alicommit-malp/Easy-Retry</projectUrl>
+    <description>Easily retry your asynchronous operation</description>
+    <copyright>Null</copyright>
+    <tags>Async Task Retry Asynchronous</tags>
+    <repository type="GIT" url="https://github.com/alicommit-malp/Easy-Retry" />
+    <dependencies>
+      <group targetFramework=".NETCoreApp3.1">
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="3.1.7" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

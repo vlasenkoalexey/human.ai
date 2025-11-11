@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Assistant.speech.unity
+    guid: 9bdbce1a9483c91419c036f6e5aaee0d
+  - enabled: 0
+    path: Assets/Crazy Minnow Studio/Examples/Scenes/SalsaRtVoice+iOSnative.unity
+    guid: 9fd59ce07ab6d754a9d1c5ff575b348a
+  - enabled: 0
+    path: Assets/Recognissimo/Samples/SpeechRecognizerExample/SpeechRecognizerExample.unity
+    guid: b3e96f1cf9f5047e5a9c184d0e31c210
+  - enabled: 0
+    path: Assets/Scenes/TestToSpeechDebugger.unity
+    guid: bb7a852987921924c82f1bb829d410ca
+  - enabled: 0
+    path: Assets/Scenes/Avatar.unity
+    guid: 0dd55f1d8696e49449372186b0624af0
+  - enabled: 1
+    path: Assets/Scenes/Assistant.ai.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/SpeechAndText/Sample/SampleSpeechToText.unity
+    guid: d9447599b4cad0245ac00fa552c354b6
+  - enabled: 0
+    path: Assets/AdvancedInputField/Samples/Scenes/TextMeshPro/Chat.unity
+    guid: acb216b8ffca9f747bab764a67c224d9
+  m_configObjects: {}
